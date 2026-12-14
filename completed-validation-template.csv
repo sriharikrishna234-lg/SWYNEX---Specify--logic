@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (supplied case T08),Accepted; output=1,Accepted; output=1,PASS,Boolean rule recomputation matches supplied expected_output.
+T02,Missing or empty input (synthetic: input_b blank),Reject; no output,Rejected: missing input error; no output,PASS,Missing-value guard triggered.
+T03,Constraint violation (synthetic: input_a=2),Reject; no output,Rejected: binary-domain error; no output,PASS,Binary-domain guard triggered.

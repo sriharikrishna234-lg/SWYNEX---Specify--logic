@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,"Normal supplied case T08: reset=0, enable=1, input_a=1, input_b=1",Accepted; output=1,Accepted; output=1,PASS,Recomputed from the specified Boolean rule; matches supplied T08 expected_output=1.
+V02,"Synthetic missing-input case: input_b is blank; other inputs 0,1,1",Reject record; do not substitute a value or produce output,"Rejected with ValueError: Missing input: reset, enable, input_a and input_b are required.",PASS,Strict input validation raised the missing-input error; no output was generated.
+V03,"Synthetic constraint-violation case: reset=0, enable=1, input_a=2, input_b=1",Reject record; digital inputs must be 0 or 1,Rejected with ValueError: Constraint violation: digital inputs must be 0 or 1.,PASS,Strict input validation rejected input_a=2; no output was generated.
